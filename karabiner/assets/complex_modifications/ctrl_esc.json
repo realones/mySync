@@ -1,0 +1,32 @@
+{
+  "title": "Post esc if ctrl is pressed alone.",
+  "rules": [
+    {
+      "description": "Post esc if ctrl is pressed alone, Post ctrl if not pressed alone",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "left_control",
+            "modifiers": {
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "left_control",
+              "lazy": true
+            }
+          ],
+          "to_if_alone": [
+            {
+              "key_code": "escape"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Post esc if caps_lock is pressed alone.",
+  "rules": [
+    {
+      "description": "Post esc if caps_lock is pressed alone, Post ctrl if not pressed alone",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "caps_lock",
+            "modifiers": {
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "left_control"
+            }
+          ],
+          "to_if_alone": [
+            {
+              "key_code": "escape"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
